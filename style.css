@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: white;
+  transition: 0.3s;
+}
+
+body.light {
+  background: #f1f5f9;
+  color: black;
+}
+
+/* Toggle */
+#toggle {
+  position: fixed;
+  top: 15px;
+  right: 20px;
+  padding: 10px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* Nav */
+nav {
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  color: inherit;
+}
+
+/* Sections */
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skills div {
+  background: #1e293b;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+/* Project */
+.project {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  background: rgba(30, 41, 59, 0.6);
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.project img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 15px;
+  margin-right: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.github {
+  background: black;
+  color: white;
+}
+
+.demo {
+  background: #38bdf8;
+  color: black;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .project {
+    grid-template-columns: 1fr;
+  }
+}

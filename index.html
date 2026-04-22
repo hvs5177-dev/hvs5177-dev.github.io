@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Harshvardhan Singh | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Typing Effect -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+
+<button id="toggle">🌙</button>
+
+<header>
+  <h1>Harshvardhan Singh</h1>
+  <p><span id="typing"></span></p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#resume">Resume</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a CSE student passionate about Machine Learning and Web Development. I build intelligent and user-friendly systems.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><i class="fab fa-python"></i> Python</div>
+    <div><i class="fas fa-brain"></i> Machine Learning</div>
+    <div><i class="fab fa-html5"></i> HTML</div>
+    <div><i class="fab fa-css3-alt"></i> CSS</div>
+    <div><i class="fab fa-js"></i> JavaScript</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>🚀 Featured Project</h2>
+
+  <div class="project">
+    <div class="project-left">
+      <img src="project1.png" alt="EduPredict AI">
+    </div>
+
+    <div class="project-right">
+      <h3>EduPredict AI – Student Performance Predictor</h3>
+
+      <p><strong>Description:</strong> ML web app predicting student performance with an interactive dashboard.</p>
+
+      <ul>
+        <li>Real-time prediction</li>
+        <li>Interactive dashboard</li>
+        <li>Risk analysis</li>
+      </ul>
+
+      <div class="buttons">
+        <a href="https://github.com/hvs5177-dev/EduPredict" target="_blank" class="btn github">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+
+        <a href="#" class="btn demo">
+          <i class="fas fa-play"></i> Demo
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="resume">
+  <h2>Resume</h2>
+  <a href="resume.pdf" target="_blank" class="btn demo">Download Resume</a>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p><i class="fas fa-envelope"></i> hvs5177@gmail.com</p>
+  
+  <p>
+    <i class="fab fa-github"></i> 
+    <a href="https://github.com/hvs5177-dev" target="_blank">GitHub</a>
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Harshvardhan Singh</p>
+</footer>
+
+<script>
+  new Typed("#typing", {
+    strings: ["Machine Learning Enthusiast", "Web Developer", "AI Explorer"],
+    typeSpeed: 50,
+    backSpeed: 30,
+    loop: true
+  });
+
+  const toggle = document.getElementById("toggle");
+  toggle.onclick = () => {
+    document.body.classList.toggle("light");
+  };
+</script>
+
+</body>
+</html>
